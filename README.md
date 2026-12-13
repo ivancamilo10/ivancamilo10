@@ -6,7 +6,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=E84040&center=true&vCenter=true&width=720&lines=Building+reliable+software+from+requirements+to+production;Founder+%26+Software+Lead+%40+Mins+Solutions+TI;Partner+%26+Technology+Lead+%40+LAOS+Consultores;QA+Automation+%C2%B7+AI+Integration+%C2%B7+Full+Stack+%26+Mobile" alt="Typing intro" />
 </a>
 
-**Barranquilla, Colombia** · Remote-ready (UTC−5)
+**Barranquilla, Colombia** · Remote-ready (UTC−5) · EN / ES
+
+<img src="https://img.shields.io/badge/status-open_to_projects_%26_partnerships-3FB950?style=flat-square&labelColor=0D1117" alt="Status" />
+<img src="https://img.shields.io/badge/leading-2_companies-E84040?style=flat-square&labelColor=0D1117" alt="Companies" />
+<img src="https://img.shields.io/badge/focus-QA_%C2%B7_AI_%C2%B7_Full_Stack-0D1117?style=flat-square&labelColor=E84040" alt="Focus" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://miportafolio-theta-brown.vercel.app/)
 [![Mins Solutions TI](https://img.shields.io/badge/Mins_Solutions_TI-E84040?style=for-the-badge&logoColor=white)](https://minssolutionsti.dev)
@@ -20,7 +24,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## 👨‍💻 About
 
@@ -29,6 +33,14 @@ I design and deliver software for businesses that need systems they can depend o
 I lead technology on two fronts: as **Founder & Software Lead of [Mins Solutions TI](https://minssolutionsti.dev)**, where I own the full delivery cycle for client products, and as **Partner & Technology Lead at LAOS Consultores**, where I build and direct the collection-management platform behind its BPO operation, with a focus on automation, quality, and AI.
 
 I started in **Quality Assurance at GBM**, and that discipline shapes how I build: quality is designed in from the first requirement, not inspected at the end.
+
+<div align="center">
+
+| 🏢 **2** | 📦 **10** | 🧪 **QA-first** | 🤖 **AI-native** |
+|:--:|:--:|:--:|:--:|
+| companies led | featured projects | quality by design | LLMs & automation |
+
+</div>
 
 <table>
 <tr>
@@ -53,7 +65,7 @@ I started in **Quality Assurance at GBM**, and that discipline shapes how I buil
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## 🚀 Experience
 
@@ -101,7 +113,7 @@ Quality assurance for enterprise software: test design and execution, defect tra
 - Managed version control with Git/GitHub across every delivered project
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## 🛠️ What I Deliver
 
@@ -112,7 +124,7 @@ Quality assurance for enterprise software: test design and execution, defect tra
 | 🤖 **AI Integration & Automation** | Chatbots, LLM integration (Claude, OpenAI), n8n workflows, LangChain agents, structured-output pipelines |
 | ✅ **Quality Engineering** | Test strategy, API and UI automation, performance testing, release quality gates |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## ⭐ Featured Work
 
@@ -161,7 +173,7 @@ An intelligent chatbot built to automate processes and improve how users interac
 
 More in my [portfolio](https://miportafolio-theta-brown.vercel.app/) and [repositories](https://github.com/ivancamilo10?tab=repositories).
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## 🧰 Technical Stack
 
@@ -175,11 +187,15 @@ More in my [portfolio](https://miportafolio-theta-brown.vercel.app/) and [reposi
 
 | Area | Technologies |
 |:--|:--|
+| **Languages** | TypeScript · JavaScript · Python · Dart · Ruby · PHP · Java |
+| **Frontend & Mobile** | React · Next.js · Angular · Astro · Flutter · Tailwind CSS |
+| **Databases** | PostgreSQL · MySQL · MongoDB · Redis · Supabase |
 | **Backend** | Node.js · NestJS · Express · Ruby on Rails · Django · GraphQL · REST APIs |
 | **AI & Automation** | Claude API · OpenAI API · LangChain · n8n · Prompt engineering |
 | **Testing** | Playwright · Cypress · Selenium · Serenity BDD · Postman · JMeter |
+| **DevOps & Tools** | Git · GitHub Actions · Docker · Vercel · AWS (learning) |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## 🏅 Certifications
 
@@ -192,23 +208,29 @@ More in my [portfolio](https://miportafolio-theta-brown.vercel.app/) and [reposi
 **Education:** B.Sc. Systems Engineering, Corporación Universitaria Americana (2025 – 2028, in progress) · Technologist in Software Analysis and Development, SENA (2023 – 2025) · Systems Technician, SENA (2021 – 2022)
 **Languages:** Spanish (native) · English (professional working proficiency)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## 🔭 Current Focus
 
-- Scalable Flutter architecture
-- NestJS and microservices
-- AI agents with n8n and LangChain
-- End-to-end test automation with Playwright
-- Cloud deployment on AWS and Supabase
+| Topic | Status |
+|:--|:--|
+| Scalable Flutter architecture | ![](https://img.shields.io/badge/-in_progress-E84040?style=flat-square) |
+| NestJS and microservices | ![](https://img.shields.io/badge/-in_progress-E84040?style=flat-square) |
+| AI agents with n8n and LangChain | ![](https://img.shields.io/badge/-building-3FB950?style=flat-square) |
+| End-to-end test automation with Playwright | ![](https://img.shields.io/badge/-daily_use-3FB950?style=flat-square) |
+| Cloud deployment on AWS and Supabase | ![](https://img.shields.io/badge/-learning-6E7681?style=flat-square) |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 ## 📊 GitHub Activity
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=ivancamilo10&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=E84040&icon_color=E84040&text_color=c9d1d9" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivancamilo10&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=E84040&text_color=c9d1d9&langs_count=6" />
+</p>
+
+<p align="center">
+  <img height="160" src="https://streak-stats.demolab.com?user=ivancamilo10&theme=github-dark-blue&hide_border=true&background=0D1117&ring=E84040&fire=E84040&currStreakLabel=E84040" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -223,7 +245,7 @@ More in my [portfolio](https://miportafolio-theta-brown.vercel.app/) and [reposi
   </picture>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B1A1A,100:0D1117&height=2" width="100%" alt="" />
 
 <div align="center">
 
